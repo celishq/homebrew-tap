@@ -1,6 +1,6 @@
 cask "openspot" do
-  version "0.0.16"
-  sha256 "088a587dff3dcb8f0ebae741772953afb2efd5a970a2de068ebe49b77b6c1ffc"
+  version "0.1.0"
+  sha256 "2464b2f30951ff1e866253fcd5732c8e16dacc603220fe3c9579a65b278dcb0c"
 
   url "https://github.com/celishq/openspot/releases/download/v#{version}/Openspot-#{version}.dmg"
   name "Openspot"
